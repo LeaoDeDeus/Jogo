@@ -5,6 +5,7 @@ vel     = 2;
 velh    = 0;
 velv    = 0;
 
+z = 0;
 // Variaveis dos controles
 
 left    = 0;

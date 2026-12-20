@@ -30,6 +30,7 @@
   "resources":[
     {"id":{"name":"obj_arbusto","path":"objects/obj_arbusto/obj_arbusto.yy",},},
     {"id":{"name":"obj_arvore","path":"objects/obj_arvore/obj_arvore.yy",},},
+    {"id":{"name":"obj_brilho","path":"objects/obj_brilho/obj_brilho.yy",},},
     {"id":{"name":"obj_colisao","path":"objects/obj_colisao/obj_colisao.yy",},},
     {"id":{"name":"obj_drop","path":"objects/obj_drop/obj_drop.yy",},},
     {"id":{"name":"obj_flor","path":"objects/obj_flor/obj_flor.yy",},},
@@ -44,6 +45,7 @@
     {"id":{"name":"sh_brilho","path":"shaders/sh_brilho/sh_brilho.yy",},},
     {"id":{"name":"spr_arbusto","path":"sprites/spr_arbusto/spr_arbusto.yy",},},
     {"id":{"name":"spr_arvore","path":"sprites/spr_arvore/spr_arvore.yy",},},
+    {"id":{"name":"spr_brilho","path":"sprites/spr_brilho/spr_brilho.yy",},},
     {"id":{"name":"spr_colisao","path":"sprites/spr_colisao/spr_colisao.yy",},},
     {"id":{"name":"spr_drop","path":"sprites/spr_drop/spr_drop.yy",},},
     {"id":{"name":"spr_flor","path":"sprites/spr_flor/spr_flor.yy",},},
@@ -52,6 +54,7 @@
     {"id":{"name":"spr_player_run","path":"sprites/spr_player_run/spr_player_run.yy",},},
     {"id":{"name":"spr_reflexo","path":"sprites/spr_reflexo/spr_reflexo.yy",},},
     {"id":{"name":"spr_seletor","path":"sprites/spr_seletor/spr_seletor.yy",},},
+    {"id":{"name":"spr_sombra","path":"sprites/spr_sombra/spr_sombra.yy",},},
     {"id":{"name":"spr_tiles01","path":"sprites/spr_tiles01/spr_tiles01.yy",},},
     {"id":{"name":"tl_grama","path":"tilesets/tl_grama/tl_grama.yy",},},
   ],

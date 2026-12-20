@@ -1,6 +1,10 @@
 // Eu quero desenhar o meu player
 //draw_self();
 
+
+// Desenhando a sombra do objeto 
+desenha_sombra(.6);
+
 // Desenhando o meu personagem e fazendo ele olhar para o lado certo
 draw_sprite_ext(sprite_index,
                 image_index,x,y,

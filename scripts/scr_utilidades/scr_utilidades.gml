@@ -2,6 +2,18 @@
 // Deixando o jogo aleatorio
 randomize();
 
+function desenha_sombra(_escala = .5)
+{
+    // Mudando a escala da sombra com base na altura do sprite
+    var _val = 1-(-z/20);
+    
+    //draw_text(x,y-30,_val)
+    // Desenhando a sombra do objeto drop
+   var _y = y- sprite_yoffset+sprite_height;
+   draw_sprite_ext(spr_sombra,0,x,y,_escala*_val,_escala*_val,0,c_white,.25*_val);
+
+}
+
 function ajusta_depth()
 {
     depth = -y;
@@ -57,7 +69,7 @@ function efeito_brilho(_cor = c_white,_tempo = 30) constructor
     // Brilhando no step
     static  brilhando = function () 
     {
-        show_debug_message(alpha);
+        //show_debug_message(alpha);
         //Checando se eu devo brilhar
         if (brilho) 
         {
