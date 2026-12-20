@@ -1,0 +1,1 @@
+global.seletor_visivel = true;
