@@ -1,9 +1,16 @@
 ini_boing();
 
+
+
+
 vida_max    = 2;
 vida        = vida_max;
 
 meu_brilho = new efeito_brilho();
+
+z = 0;
+velz = 0;
+gra = 0.25;
 
 aplica_meu_efeito = function ()
 {

@@ -90,7 +90,7 @@ function efeito_brilho(_cor = c_white,_tempo = 30) constructor
             {
                 shader_set(sh_brilho);
                 // Esse codigo esta rodando dentro do outro cara
-            	draw_sprite_ext(sprite_index,image_index,x,y,xscale,yscale,image_angle,_cor,_alpha);
+            	draw_sprite_ext(sprite_index,image_index,x,y+z,xscale,yscale,image_angle,_cor,_alpha);
                 shader_reset();
             }
         }
